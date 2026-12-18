@@ -4,7 +4,13 @@
 
 ; Automated verification for Bond CompactBinary v1, NightLightController, and NightLightSchedule.
 
-resultFile := A_ScriptDir . "\test_result.txt"
+logsDir := A_ScriptDir . "\logs"
+if (!DirExist(logsDir))
+    DirCreate(logsDir)
+
+; Windows forbids ':' in filenames, so '-' separates date/time components: dd-MM-yyyy_HH-mm-ss
+timestamp := FormatTime(A_Now, "dd-MM-yyyy_HH-mm-ss")
+resultFile := logsDir . "\" . timestamp . "_testNightLight_log.txt"
 try FileDelete(resultFile)
 
 OnError(HandleTestError)

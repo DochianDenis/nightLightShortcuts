@@ -1,2 +1,2 @@
-tests/test_result.txt
+tests/logs/
 *.log

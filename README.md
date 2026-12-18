@@ -56,4 +56,5 @@ PauseUntilNextHourOnManual=1
 - `lib/NightLight.ahk` — Native Windows 11 Night Light registry controller
 - `lib/Osd.ahk` — Translucent Windows 11-style on-screen percentage popup
 - `lib/Schedule.ahk` — Optional hourly ramp-up/ramp-down scheduler & settings dialog
-- `tests/TestNightLight.ahk` — Automated round-trip and live controller tests
+- `tests/TestNightLight.ahk` — Automated round-trip and live controller tests (writes timestamped logs to `tests/logs/`)
+- `tests/cleanOldLogs.ahk` — Deletes test logs in `tests/logs/` older than one week
